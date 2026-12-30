@@ -32,20 +32,20 @@ It contains clean, standalone `.cpp` files (without Visual Studio build clutter)
 | # | Topic / Description | File |
 |---|---|---|
 | 01 | Fill 3×3 Matrix with Random Numbers | [Problem-01.cpp](./Course-07-Algorithms-Level-3/Problem-01.cpp) |
-| 02 | 3×3 Random Matrix (Row Sum Setup) | [Problem-02.cpp](./Course-07-Algorithms-Level-3/Problem-02.cpp) |
+| 02 | Fill 3×3 Matrix with Random Numbers *(duplicate of Problem 01)* | [Problem-02.cpp](./Course-07-Algorithms-Level-3/Problem-02.cpp) |
 | 03 | Sum Each Row in a 3×3 Matrix | [Problem-03.cpp](./Course-07-Algorithms-Level-3/Problem-03.cpp) |
 | 04 | Sum Each Column in a 3×3 Matrix | [Problem-04.cpp](./Course-07-Algorithms-Level-3/Problem-04.cpp) |
 | 05 | Sum Each Column in a 3×3 Matrix (Store in Array) | [Problem-05.cpp](./Course-07-Algorithms-Level-3/Problem-05.cpp) |
 | 06 | Fill 3×3 Matrix with Ordered Numbers | [Problem-06.cpp](./Course-07-Algorithms-Level-3/Problem-06.cpp) |
 | 07 | Transpose a 3×3 Ordered Matrix | [Problem-07.cpp](./Course-07-Algorithms-Level-3/Problem-07.cpp) |
 | 08 | Print Middle Row & Middle Column of Matrix | [Problem-08.cpp](./Course-07-Algorithms-Level-3/Problem-08.cpp) |
-| 09 | Print Middle Row & Middle Column of Matrix | [Problem-09.cpp](./Course-07-Algorithms-Level-3/Problem-09.cpp) |
+| 09 | Print Middle Row & Middle Column of Matrix *(same task as Problem 08)* | [Problem-09.cpp](./Course-07-Algorithms-Level-3/Problem-09.cpp) |
 | 10 | Sum of All Elements in a Matrix | [Problem-10.cpp](./Course-07-Algorithms-Level-3/Problem-10.cpp) |
 | 11 | Check Matrices Equality (by Sum) | [Problem-11.cpp](./Course-07-Algorithms-Level-3/Problem-11.cpp) |
 | 12 | Check Typical Matrices | [Problem-12.cpp](./Course-07-Algorithms-Level-3/Problem-12.cpp) |
 | 13 | Check Identity Matrix | [Problem-13.cpp](./Course-07-Algorithms-Level-3/Problem-13.cpp) |
 | 14 | Check Scalar Matrix | [Problem-14.cpp](./Course-07-Algorithms-Level-3/Problem-14.cpp) |
-| 15 | Check Scalar / Count Number in Matrix | [Problem-15.cpp](./Course-07-Algorithms-Level-3/Problem-15.cpp) |
+| 15 | Check Scalar Matrix *(duplicate of Problem 14)* | [Problem-15.cpp](./Course-07-Algorithms-Level-3/Problem-15.cpp) |
 | 16 | Check Sparse Matrix | [Problem-16.cpp](./Course-07-Algorithms-Level-3/Problem-16.cpp) |
 | 17 | Check if Number Exists in Matrix | [Problem-17.cpp](./Course-07-Algorithms-Level-3/Problem-17.cpp) |
 | 18 | Print Intersected Numbers in Two Matrices | [Problem-18.cpp](./Course-07-Algorithms-Level-3/Problem-18.cpp) |
