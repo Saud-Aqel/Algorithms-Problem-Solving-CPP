@@ -107,6 +107,6 @@ int main()
 	else
 		cout << "\nNo, Date is NOT withen Period\n";
 
-	system("paues>0");
+	system("pause>0");
 	return 0;
 }

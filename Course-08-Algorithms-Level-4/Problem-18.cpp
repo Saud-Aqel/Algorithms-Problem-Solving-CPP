@@ -124,7 +124,7 @@ sDate GetSystemDate()
 
 	Date2.sYear = now->tm_year + 1900;
 	Date2.sMonth = now->tm_mon + 1;
-	Date2.sDay = now->tm_wday ;
+	Date2.sDay = now->tm_mday;
 
 	return Date2;
 }
