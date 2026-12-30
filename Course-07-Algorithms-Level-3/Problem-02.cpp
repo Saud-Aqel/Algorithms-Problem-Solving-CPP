@@ -1,0 +1,42 @@
+#include <iostream>
+#include <iomanip>
+#include <cstdlib>
+#include <ctime>
+using namespace std;
+int RandNumber(int from, int to)
+{
+	int randNumber = rand() % (to - from + 1) + from;
+	return randNumber;
+}
+
+void FillMatrisWithRandomNumbers(int arr[3][3], short Rows, short Cols)
+{
+	for (int i = 0; i < Rows; i++)
+	{
+		for (int j = 0; j < Cols; j++)
+		{
+			arr[i][j] = RandNumber(1, 100);
+		}
+	}
+}
+
+void PrintMatrix(int arr[3][3], short Rows, short Cols)
+{
+	for (int i = 0; i < Rows; i++)
+	{
+		for (int j = 0; j < Cols; j++)
+		{
+			cout << setw(3) << arr[i][j] << "  ";
+		}
+		cout << endl;
+	}
+}
+int main() {
+	srand((unsigned)time(NULL));
+
+	int arr[3][3];
+	FillMatrisWithRandomNumbers(arr, 3, 3);
+	cout << "The Follwing is a 3*3 random matris:" << endl;
+	PrintMatrix(arr, 3, 3);
+	return 0;
+}
